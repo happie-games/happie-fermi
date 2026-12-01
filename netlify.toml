@@ -1,0 +1,5 @@
+# Plain static site (HTML, JS, fonts) with no build step.
+# The files are served as-is from the happie-fermi-cloudflare folder.
+[build]
+  publish = "happie-fermi-cloudflare"
+  command = ""
